@@ -27,6 +27,7 @@ src/orderbias/          Portable core (no cluster paths; lightweight data/config
 configs/                Model and experiment YAML files (see configs/README.md)
 scripts/                build_unified_dataset.py  (run anywhere)
                         train_judge.py  (training environment; see training/README.md)
+                        compute_metrics.py  (scores judge predictions; no GPU needed)
 cluster/                ISOLATED Longleaf layer: SLURM, modules, conda env
 tests/                  offline adapter tests
 requirements.txt        portable, data-only deps
