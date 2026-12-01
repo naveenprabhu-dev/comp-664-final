@@ -7,3 +7,7 @@ datasets>=2.18
 huggingface_hub>=0.23
 requests>=2.31
 PyYAML>=6.0
+
+# Metrics and analysis (scripts/compute_metrics.py)
+numpy>=1.24
+matplotlib>=3.7
